@@ -1,0 +1,7 @@
+{
+  "description": "Une application de diarisation et de traduction en temps réel par IA. Transcrit les conversations enregistrées en identifiant les interlocuteurs, ou traduit la parole en direct.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "DIARISATION"
+}
